@@ -1,8 +1,10 @@
 # Jurnal Mood Harian
 
-Aplikasi desktop berbasis Java Swing dan MySQL untuk mencatat cerita harian beserta suasana hati (mood). Program ini dibuat sebagai latihan materi Thread dan Database pada Java.## Tampilan Program
+Aplikasi desktop berbasis Java Swing dan MySQL untuk mencatat cerita harian beserta suasana hati (mood). Program ini dibuat sebagai latihan materi Thread dan Database pada Java.
 
-<img width="959" height="539" alt="Cuplikan layar 2026-12-22 095007" src="https://github.com/user-attachments/assets/83527aa2-4fe8-4e72-aef2-e5aa0ab304a5" />
+## Tampilan Program
+
+<img width="631" height="397" alt="Cuplikan layar 2026-12-21 213812" src="https://github.com/user-attachments/assets/4993e720-5b23-4d4f-8a7c-e66ec830f6cc" />
 
 Gambar di atas menunjukkan program setelah beberapa cerita tersimpan. Setiap baris pada tabel diberi warna sesuai mood, dan ringkasan jumlah tiap mood ditampilkan di bagian bawah jendela.## Gambaran Umum
 Setiap cerita memiliki tanggal, mood, judul, dan isi. Data disimpan di database MySQL sehingga tidak hilang ketika program ditutup.
@@ -12,7 +14,9 @@ Fitur yang tersedia:
 - mencari cerita berdasarkan kata pada judul atau isi;
 - menampilkan ringkasan jumlah tiap mood, disertai kalimat penyemangat sesuai mood yang paling sering muncul;
 - membuat database dan tabel secara otomatis ketika program pertama kali dijalankan;
-- validasi masukan, yaitu judul tidak boleh kosong dan tanggal harus berformat `yyyy-MM-dd`.# Pemenuhan Ketentuan Tugas
+- validasi masukan, yaitu judul tidak boleh kosong dan tanggal harus berformat `yyyy-MM-dd`.
+
+# Pemenuhan Ketentuan Tugas
 
 **1. Menggunakan MySQL Connector (`.jar`)**
 MySQL Connector/J dimasukkan ke dalam project dan ditambahkan pada Referenced Libraries agar program dapat terhubung ke MySQL.
