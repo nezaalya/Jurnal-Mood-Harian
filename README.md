@@ -6,7 +6,9 @@ Aplikasi desktop berbasis Java Swing dan MySQL untuk mencatat cerita harian bese
 
 <img width="631" height="397" alt="Cuplikan layar 2026-12-21 213812" src="https://github.com/user-attachments/assets/4993e720-5b23-4d4f-8a7c-e66ec830f6cc" />
 
-Gambar di atas menunjukkan program setelah beberapa cerita tersimpan. Setiap baris pada tabel diberi warna sesuai mood, dan ringkasan jumlah tiap mood ditampilkan di bagian bawah jendela.## Gambaran Umum
+Gambar di atas menunjukkan program setelah beberapa cerita tersimpan. Setiap baris pada tabel diberi warna sesuai mood, dan ringkasan jumlah tiap mood ditampilkan di bagian bawah jendela.
+
+## Gambaran Umum
 Setiap cerita memiliki tanggal, mood, judul, dan isi. Data disimpan di database MySQL sehingga tidak hilang ketika program ditutup.
 
 Fitur yang tersedia:
@@ -28,7 +30,9 @@ Seluruh proses database dikumpulkan dalam satu class DAO, yaitu `JurnalDAO.java`
 Query dijalankan pada thread terpisah, kemudian tampilan diperbarui melalui `SwingUtilities.invokeLater`. Bagian ini ada pada method `proses` di `JurnalApp.java`.
 
 **4. Klik tombol, tombol dinonaktifkan, label "Saving..."**
-Ketika tombol Simpan Cerita diklik, seluruh tombol dinonaktifkan dan label status berubah menjadi "Saving...". Bagian ini juga ada pada method `proses` di `JurnalApp.java`.### Rincian DAO (`JurnalDAO.java`)
+Ketika tombol Simpan Cerita diklik, seluruh tombol dinonaktifkan dan label status berubah menjadi "Saving...". Bagian ini juga ada pada method `proses` di `JurnalApp.java`.
+
+### Rincian DAO (`JurnalDAO.java`)
 
 - **Connection**: dibuat melalui `DriverManager.getConnection` pada method `koneksi`.
 - **PreparedStatement**: seluruh query memakai parameter `?` yang diisi melalui `setString` atau `setObject`, sehingga lebih aman dari SQL injection.
